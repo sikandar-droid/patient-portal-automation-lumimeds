@@ -1,0 +1,20 @@
+{"location":"PatientProfilePage.js:27","message":"navigateToProfile: START","data":{"url":"https://staging.lumimeds.com/patient"},"timestamp":1770232126863,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:27","message":"navigateToProfile: START","data":{"url":"https://staging.lumimeds.com/patient/login"},"timestamp":1770232127249,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:27","message":"navigateToProfile: START","data":{"url":"https://staging.lumimeds.com/patient"},"timestamp":1770232128193,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:27","message":"navigateToProfile: START","data":{"url":"https://staging.lumimeds.com/patient"},"timestamp":1770232128992,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:36","message":"Profile button check","data":{"buttonCount":1,"buttonVisible":false},"timestamp":1770232129889,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:36","message":"Profile button check","data":{"buttonCount":0,"buttonVisible":false},"timestamp":1770232130282,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:36","message":"Profile button check","data":{"buttonCount":1,"buttonVisible":false},"timestamp":1770232131229,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:36","message":"Profile button check","data":{"buttonCount":1,"buttonVisible":false},"timestamp":1770232132011,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:27","message":"navigateToProfile: START","data":{"url":"https://staging.lumimeds.com/patient"},"timestamp":1770232145155,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:36","message":"Profile button check","data":{"buttonCount":1,"buttonVisible":false},"timestamp":1770232148175,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:27","message":"navigateToProfile: START","data":{"url":"https://staging.lumimeds.com/patient"},"timestamp":1770232153398,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:27","message":"navigateToProfile: START","data":{"url":"https://staging.lumimeds.com/patient/login"},"timestamp":1770232154396,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:27","message":"navigateToProfile: START","data":{"url":"https://staging.lumimeds.com/patient"},"timestamp":1770232154415,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:36","message":"Profile button check","data":{"buttonCount":1,"buttonVisible":false},"timestamp":1770232156440,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:36","message":"Profile button check","data":{"buttonCount":0,"buttonVisible":false},"timestamp":1770232157431,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:36","message":"Profile button check","data":{"buttonCount":1,"buttonVisible":false},"timestamp":1770232157435,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:27","message":"navigateToProfile: START","data":{"url":"https://staging.lumimeds.com/patient"},"timestamp":1770232170245,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:36","message":"Profile button check","data":{"buttonCount":1,"buttonVisible":false},"timestamp":1770232173259,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:27","message":"navigateToProfile: START","data":{"url":"https://staging.lumimeds.com/patient"},"timestamp":1770232175964,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"PatientProfilePage.js:36","message":"Profile button check","data":{"buttonCount":1,"buttonVisible":false},"timestamp":1770232179004,"sessionId":"debug-session","hypothesisId":"A"}
